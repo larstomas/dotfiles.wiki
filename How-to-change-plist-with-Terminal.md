@@ -1,8 +1,10 @@
 
 ## Workflow
+```
 % defaults read > before
 % defaults read > after
 % diff before after
+```
 
 ## Examples
 
